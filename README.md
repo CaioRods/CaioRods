@@ -1,19 +1,103 @@
+
 <div align="center">
 
-<!-- TOPPER E NOME ANIMADOS VIA API -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bf953f,50:fcf6ba,100:b38728&height=250&section=header&text=Caio%20Rodrigues&fontSize=50&fontColor=ffffff&animation=twinkling&desc=DESENVOLVEDOR%20FULL-STACK%20%E2%80%A2%20ENGENHARIA%20DE%20SOFTWARE&descAlignY=65&descColor=ffffff&descFontSize=14" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B12,45:25212A,100:BF953F&text=CAIO%20RODRIGUES&fontColor=F5E8C8&fontSize=48&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=13&descAlignY=62&animation=fadeIn" />
+
+<a href="https://portfolio-caio-rod.vercel.app">
+  <img src="https://img.shields.io/badge/PORTFOLIO-080B12?style=for-the-badge&logo=vercel&logoColor=BF953F"/>
+</a>
+<a href="https://instagram.com/caio.riguess">
+  <img src="https://img.shields.io/badge/INSTAGRAM-080B12?style=for-the-badge&logo=instagram&logoColor=BF953F"/>
+</a>
+<a href="https://wa.me/5518996392316">
+  <img src="https://img.shields.io/badge/WHATSAPP-080B12?style=for-the-badge&logo=whatsapp&logoColor=BF953F"/>
+</a>
 
 <br/>
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/caio.riguess)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5518996392316)
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+### Building ideas into digital experiences.
+
+*Transformando processos complexos em tecnologia inteligente,*
+*interfaces sofisticadas e soluções que geram resultados.*
+
+</div>
 
 <br/>
 
-### Engenheiro de Software focado em arquiteturas escaláveis e soluções operacionais de alto impacto. Especialista em transformar processos corporativos complexos em interfaces modernas, minimalistas e de altíssima performance.
+---
 
-<br/>
+<div align="center">
+
+## ✦ ABOUT ME
+
+</div>
+
+Desenvolvedor de software apaixonado por tecnologia, arquitetura de sistemas e design de interfaces.
+
+Meu trabalho é unir engenharia e criatividade para desenvolver aplicações que resolvem problemas reais, otimizam operações e oferecem experiências intuitivas.
+
+- Desenvolvimento de sistemas empresariais.
+- Arquitetura de aplicações desktop e web.
+- Automação de processos operacionais.
+- Design de interfaces e experiência do usuário.
+- Integração de tecnologias e inteligência artificial.
+
+---
+
+<div align="center">
+
+## ✦ SELECTED PROJECTS
+
+</div>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 01. CONTROLADORIA AW
+
+**Enterprise Management System**
+
+Sistema de gestão operacional desenvolvido para centralizar processos de controladoria, logística, pesagem e rastreabilidade.
+
+`Electron` `Node.js` `SQLite` `Socket.io`
+
+</td>
+<td width="50%" valign="top">
+
+### 02. M&M CEBOLAS
+
+**Business Management Platform**
+
+Plataforma empresarial com foco em centralização de informações, automação de processos e gestão operacional.
+
+`JavaScript` `Node.js` `Web` `Database`
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## ✦ TECHNOLOGY STACK
+
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=ts,js,python,html,css" />
+
+**BACKEND & DESKTOP**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,electron" />
+
+**FRONTEND & MOBILE**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,expo" />
+
+**DATABASE & TOOLS**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,git,github,vscode" />
 
 </div>
 
@@ -21,65 +105,42 @@
 
 <div align="center">
 
-## 🚀 Projetos em Destaque
+## ✦ GITHUB ANALYTICS
 
-**💼 Sistema Operacional | M&M Cebolas** <br/>
-*Centralização de dados, controle em tempo real e substituição de processos manuais por fluxos automatizados.*
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=CaioRods&show_icons=true&hide_border=true&bg_color=080B12&title_color=BF953F&icon_color=BF953F&text_color=E5E7EB&rank_icon=github" />
 
-**🏭 Controladoria AW** <br/>
-*Arquitetura de rastreamento logístico, balança e controle de estoque estruturada do zero.*
-
-</div>
-
----
-
-<div align="center">
-
-## 💻 Stack Tecnológica
-
-| Core & Linguagens | Backend & Desktop | Frontend & Mobile | Bancos de Dados |
-| :---: | :---: | :---: | :---: |
-| <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" /><br/><br/><img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /><br/><br/><img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> | <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" /><br/><br/><img src="https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white" /><br/><br/><img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" /> | <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /><br/><br/><img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" /><br/><br/><img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" /> | <img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" /><br/><br/><img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" /><br/><br/><img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" /> |
-
-<br/>
-
-</div>
-
----
-
-<div align="center">
-
-## 📈 Métricas e Desempenho
-
-<img src="https://github-readme-stats.vercel.app/api?username=CaioRods&show_icons=true&hide_border=true&bg_color=0d1117&title_color=bf953f&text_color=c9d1d9&icon_color=bf953f" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com?user=CaioRods&theme=dark&hide_border=true&background=0d1117&ring=bf953f&fire=bf953f&currStreakLabel=bf953f&currStreakNum=ffffff&sideLabels=c9d1d9" width="48%" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=CaioRods&hide_border=true&background=080B12&ring=BF953F&fire=BF953F&currStreakLabel=BF953F&sideLabels=E5E7EB&dates=888888" />
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioRods&layout=compact&hide_border=true&bg_color=0d1117&title_color=bf953f&text_color=c9d1d9" width="50%" />
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioRods&layout=compact&hide_border=true&bg_color=080B12&title_color=BF953F&text_color=E5E7EB" />
 
 <br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CaioRods&bg_color=080B12&color=BF953F&line=BF953F&point=FFFFFF&area=true&hide_border=true" />
+
+<br/>
 
 <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=CaioRods&bg_color=0d1117&color=bf953f&line=bf953f&point=ffffff&hide_border=true" width="100%" />
-
-<br/>
-
 </div>
 
 ---
 
 <div align="center">
 
-### ⚡ Performance | 🎨 UI/UX Responsiva | ⚙️ Automação de Processos
-*Disponível para sistemas customizados, consultoria técnica e projetos complexos.*
+### ENGINEERING WITH PURPOSE.
+
+*Ideas become products. Products create impact.*
 
 <br/>
 
-<!-- FOOTER SE MEXENDO COM ONDA INVERTIDA -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:bf953f,100:b38728&height=120&section=footer&text=Engenharia%20de%20Software%20Focada%20em%20Resultados&fontSize=14&fontColor=ffffff&animation=twinkling" width="100%" />
+<a href="https://portfolio-caio-rod.vercel.app">
+  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-BF953F?style=for-the-badge&logo=vercel&logoColor=080B12"/>
+</a>
+
+<br/><br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:BF953F,100:080B12"/>
 
 </div>
