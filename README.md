@@ -1,103 +1,140 @@
 
+<!-- ===================================================== -->
+<!-- CAIO RODRIGUES | APPLE LIQUID GLASS PROFILE            -->
+<!-- ===================================================== -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:080B12,45:25212A,100:BF953F&text=CAIO%20RODRIGUES&fontColor=F5E8C8&fontSize=48&fontAlignY=42&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=13&descAlignY=62&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050608,35:17191D,70:454A52,100:9EA4AD&text=Caio%20Rodrigues&fontSize=55&fontColor=FFFFFF&fontAlignY=40&animation=twinkling&desc=SOFTWARE%20DEVELOPER%20%E2%80%A2%20FULL-STACK%20%E2%80%A2%20CREATIVE%20ENGINEERING&descSize=12&descAlignY=62&descColor=C5C9D0" />
+
+<br/>
 
 <a href="https://portfolio-caio-rod.vercel.app">
-  <img src="https://img.shields.io/badge/PORTFOLIO-080B12?style=for-the-badge&logo=vercel&logoColor=BF953F"/>
+<img src="https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge&logo=safari&logoColor=111111" />
 </a>
+&nbsp;
 <a href="https://instagram.com/caio.riguess">
-  <img src="https://img.shields.io/badge/INSTAGRAM-080B12?style=for-the-badge&logo=instagram&logoColor=BF953F"/>
+<img src="https://img.shields.io/badge/INSTAGRAM-191B20?style=for-the-badge&logo=instagram&logoColor=FFFFFF" />
 </a>
+&nbsp;
 <a href="https://wa.me/5518996392316">
-  <img src="https://img.shields.io/badge/WHATSAPP-080B12?style=for-the-badge&logo=whatsapp&logoColor=BF953F"/>
+<img src="https://img.shields.io/badge/CONTACT-191B20?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF" />
 </a>
 
+<br/><br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=400&size=19&duration=3000&pause=1000&color=C5CAD3&center=true&vCenter=true&width=650&lines=Building+technology+with+purpose.;Turning+complexity+into+simplicity.;Designing+the+future%2C+one+line+at+a+time." />
+
 <br/>
 
-### Building ideas into digital experiences.
+<sub>
+DESIGN × ENGINEERING × INNOVATION
+</sub>
 
-*Transformando processos complexos em tecnologia inteligente,*
-*interfaces sofisticadas e soluções que geram resultados.*
+<br/><br/>
 
 </div>
-
-<br/>
 
 ---
 
 <div align="center">
 
-## ✦ ABOUT ME
+<img src="https://img.shields.io/badge/01-ABOUT%20ME-25282E?style=flat-square&labelColor=090A0C&color=25282E" />
+
+# Beyond the code.
 
 </div>
 
-Desenvolvedor de software apaixonado por tecnologia, arquitetura de sistemas e design de interfaces.
+I am **Caio Rodrigues**, a software developer passionate about building digital products, intelligent systems and modern user experiences.
 
-Meu trabalho é unir engenharia e criatividade para desenvolver aplicações que resolvem problemas reais, otimizam operações e oferecem experiências intuitivas.
+I believe technology should do more than solve problems — it should make complex things feel simple.
 
-- Desenvolvimento de sistemas empresariais.
-- Arquitetura de aplicações desktop e web.
-- Automação de processos operacionais.
-- Design de interfaces e experiência do usuário.
-- Integração de tecnologias e inteligência artificial.
+My work combines software engineering, automation and interface design to transform real-world challenges into practical digital solutions.
+
+<br/>
+
+<div align="center">
+
+| SOFTWARE ENGINEERING | PRODUCT DEVELOPMENT | DIGITAL EXPERIENCE |
+|:---:|:---:|:---:|
+| Scalable applications | Business solutions | Modern interfaces |
+
+</div>
 
 ---
 
 <div align="center">
 
-## ✦ SELECTED PROJECTS
+<img src="https://img.shields.io/badge/02-SELECTED%20WORK-25282E?style=flat-square&labelColor=090A0C&color=25282E" />
+
+# Selected Projects.
+
+*Technology built to solve real problems.*
 
 </div>
+
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 01. CONTROLADORIA AW
+<div align="center">
 
-**Enterprise Management System**
+### CONTROLADORIA AW
 
-Sistema de gestão operacional desenvolvido para centralizar processos de controladoria, logística, pesagem e rastreabilidade.
+<img src="https://img.shields.io/badge/ENTERPRISE-SOFTWARE-24272D?style=flat-square" />
 
-`Electron` `Node.js` `SQLite` `Socket.io`
+</div>
+
+A complete operational management ecosystem developed to modernize corporate processes.
+
+- Logistics and truck tracking.
+- Weighing and receiving management.
+- Real-time synchronization.
+- Operational dashboards.
+- Permission-based access control.
+
+**Architecture**
+
+`Electron` `Node.js` `Express` `SQLite` `Socket.io`
+
+<br/>
 
 </td>
 <td width="50%" valign="top">
 
-### 02. M&M CEBOLAS
+<div align="center">
 
-**Business Management Platform**
+### M&M CEBOLAS
 
-Plataforma empresarial com foco em centralização de informações, automação de processos e gestão operacional.
+<img src="https://img.shields.io/badge/BUSINESS-PLATFORM-24272D?style=flat-square" />
 
-`JavaScript` `Node.js` `Web` `Database`
+</div>
+
+A business management platform focused on digital transformation and operational efficiency.
+
+- Centralized information.
+- Process automation.
+- Business management.
+- Web-based access.
+- Deployment and infrastructure.
+
+**Architecture**
+
+`JavaScript` `Node.js` `Web` `Linux` `PM2`
+
+<br/>
 
 </td>
 </tr>
 </table>
 
----
-
 <div align="center">
 
-## ✦ TECHNOLOGY STACK
-
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=ts,js,python,html,css" />
-
-**BACKEND & DESKTOP**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,electron" />
-
-**FRONTEND & MOBILE**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,expo" />
-
-**DATABASE & TOOLS**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,git,github,vscode" />
+<a href="https://portfolio-caio-rod.vercel.app">
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20WORK-FFFFFF?style=for-the-badge&logo=vercel&logoColor=000000" />
+</a>
 
 </div>
 
@@ -105,23 +142,29 @@ Plataforma empresarial com foco em centralização de informações, automação
 
 <div align="center">
 
-## ✦ GITHUB ANALYTICS
+<img src="https://img.shields.io/badge/03-TECHNOLOGY%20ECOSYSTEM-25282E?style=flat-square&labelColor=090A0C&color=25282E" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=CaioRods&show_icons=true&hide_border=true&bg_color=080B12&title_color=BF953F&icon_color=BF953F&text_color=E5E7EB&rank_icon=github" />
+# Tools & Technologies.
 
-<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=CaioRods&hide_border=true&background=080B12&ring=BF953F&fire=BF953F&currStreakLabel=BF953F&sideLabels=E5E7EB&dates=888888" />
-
-<br/><br/>
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioRods&layout=compact&hide_border=true&bg_color=080B12&title_color=BF953F&text_color=E5E7EB" />
-
-<br/><br/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CaioRods&bg_color=080B12&color=BF953F&line=BF953F&point=FFFFFF&area=true&hide_border=true" />
+*The tools behind the ideas.*
 
 <br/>
 
-<img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
+### LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark" />
+
+### FRONTEND & INTERFACES
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,figma&theme=dark" />
+
+### BACKEND & DESKTOP
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,electron&theme=dark" />
+
+### DATABASES & INFRASTRUCTURE
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,sqlite,linux,git,github&theme=dark" />
 
 </div>
 
@@ -129,18 +172,65 @@ Plataforma empresarial com foco em centralização de informações, automação
 
 <div align="center">
 
-### ENGINEERING WITH PURPOSE.
+<img src="https://img.shields.io/badge/04-GITHUB%20INSIGHTS-25282E?style=flat-square&labelColor=090A0C&color=25282E" />
 
-*Ideas become products. Products create impact.*
+# The developer behind the commits.
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=CaioRods&show_icons=true&hide_border=true&bg_color=08090C&title_color=E5E7EB&text_color=A8ADB7&icon_color=D9DEE7&rank_icon=github&include_all_commits=true" />
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=CaioRods&hide_border=true&background=08090C&ring=C8CDD5&fire=FFFFFF&currStreakLabel=C8CDD5&sideLabels=A8ADB7&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=777D88" />
+
+<br/><br/>
+
+<img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CaioRods&layout=compact&hide_border=true&bg_color=08090C&title_color=E5E7EB&text_color=A8ADB7" />
+
+<br/><br/>
+
+### CONTRIBUTION ACTIVITY
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CaioRods&bg_color=08090C&color=C5CAD3&line=ADB5C0&point=FFFFFF&area=true&area_color=343A44&hide_border=true&custom_title=Contribution%20Timeline" />
+
+<br/>
+
+### A LITTLE MOTION
+
+<img width="100%" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/05-CONNECT-25282E?style=flat-square&labelColor=090A0C&color=25282E" />
+
+# Let's build something remarkable.
+
+Have an idea, a project or an interesting challenge?
+
+I'm always interested in creating things that make a difference.
 
 <br/>
 
 <a href="https://portfolio-caio-rod.vercel.app">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-BF953F?style=for-the-badge&logo=vercel&logoColor=080B12"/>
+<img src="https://img.shields.io/badge/EXPLORE%20PORTFOLIO-FFFFFF?style=for-the-badge&logo=safari&logoColor=000000" />
+</a>
+
+<a href="https://wa.me/5518996392316">
+<img src="https://img.shields.io/badge/GET%20IN%20TOUCH-22252B?style=for-the-badge&logo=whatsapp&logoColor=FFFFFF" />
 </a>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:BF953F,100:080B12"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:9EA4AD,45:454A52,100:050608&animation=twinkling" width="100%" />
+
+<sub>
+
+DESIGNED & ENGINEERED BY CAIO RODRIGUES
+
+© 2026 — ALL RIGHTS RESERVED.
+
+</sub>
 
 </div>
