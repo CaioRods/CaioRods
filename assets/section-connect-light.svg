@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="Connect — Let's build something remarkable.">
+<title>Connect — Let's build something remarkable.</title><style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif;}</style><defs><linearGradient id="eg" gradientUnits="userSpaceOnUse" x1="558" y1="0" x2="642" y2="0"><stop offset="0" stop-color="#0A84FF"/><stop offset="0.5" stop-color="#BF5AF2"/><stop offset="1" stop-color="#FF375F"/></linearGradient></defs>
+      <text x="600" y="54" text-anchor="middle" font-size="22" font-weight="600" letter-spacing="0.2" fill="url(#eg)">Connect</text>
+      <text x="600" y="146" text-anchor="middle" font-size="76" font-weight="700" letter-spacing="-2.8" fill="#1D1D1F">Let's build something remarkable.</text>
+      <text x="600" y="208" text-anchor="middle" font-size="27" font-weight="500" letter-spacing="-0.3" fill="#86868B">Have an idea, a project or an interesting challenge?</text></svg>

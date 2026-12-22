@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="GitHub insights — The developer behind the commits.">
+<title>GitHub insights — The developer behind the commits.</title><style>text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI Variable Display', 'Segoe UI', Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif;}</style><defs><linearGradient id="eg" gradientUnits="userSpaceOnUse" x1="510" y1="0" x2="690" y2="0"><stop offset="0" stop-color="#FF9F0A"/><stop offset="1" stop-color="#FF375F"/></linearGradient></defs>
+      <text x="600" y="54" text-anchor="middle" font-size="22" font-weight="600" letter-spacing="0.2" fill="url(#eg)">GitHub insights</text>
+      <text x="600" y="146" text-anchor="middle" font-size="76" font-weight="700" letter-spacing="-2.8" fill="#F5F5F7">The developer behind the commits.</text>
+      </svg>
